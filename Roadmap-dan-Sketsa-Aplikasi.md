@@ -7,10 +7,31 @@ Roadmap Project
 5. Menambahkan fitur-fitur jika ada yang kurang atau yang tertinggal
 
 Sketsa Aplikasi:
-1. ![Halaman Masuk](https://drive.google.com/file/d/1QUAdl8Iw68pL-HPLCcc0CMDPE1eddsDE/view?usp=sharing)
-2. ![Halaman Daftar](https://drive.google.com/file/d/1vewpBNYkuG158Rn5JwkECmXBS_LzFQS-/view?usp=sharing)
-3. ![Halaman Lupa Kata Sandi](https://drive.google.com/file/d/1AjSStWuimUHWDIWwcur52jeGBWMsx2Pv/view?usp=sharing)
-4. ![Menu Dashboard](https://drive.google.com/file/d/13xbfgo_aDABYKd1SYIjkxR9SqHPn4PQV/view?usp=sharing)
-5. ![Halaman Tentang Mau Minum](https://drive.google.com/file/d/1i_-6xmI2QKdpDwK7t4_aYE9h1dGeC5kX/view?usp=sharing)
-6. ![Halaman Makanan & Minuman](https://drive.google.com/file/d/1YOxe2CNiGhKFaMVTo0_Y0aGXvTEmh8wy/view?usp=sharing)
-7. ![Halaman Kontak](https://drive.google.com/file/d/10dbZoFLK-jMMmc9v_KgWyGtnDLBr_BpZ/view?usp=sharing)
+
+1. Halaman Masuk
+
+![](https://github.com/rayyanhartawan/mauminum/blob/master/Sketsa%20Aplikasi/Halaman%20login.PNG)
+
+2. Halaman Daftar
+
+![](https://github.com/rayyanhartawan/mauminum/blob/master/Sketsa%20Aplikasi/Halaman%20Daftar.PNG)
+
+3. Halaman Lupa Kata Sandi
+
+![](https://github.com/rayyanhartawan/mauminum/blob/master/Sketsa%20Aplikasi/Halaman%20Lupa%20Kata%20Sandi.PNG)
+
+4. Menu Dashboard
+
+![](https://github.com/rayyanhartawan/mauminum/blob/master/Sketsa%20Aplikasi/Menu%20Dashboard.PNG)
+
+5. Halaman Tentang Mau Minum
+
+![](https://github.com/rayyanhartawan/mauminum/blob/master/Sketsa%20Aplikasi/Halaman%20Tentang%20Mau%20Minum.PNG)
+
+6. Halaman Makanan & Minuman
+
+![](https://github.com/rayyanhartawan/mauminum/blob/master/Sketsa%20Aplikasi/Halaman%20Makanan%20%26%20Minuman.PNG)
+
+7. Halaman Kontak
+
+![](https://github.com/rayyanhartawan/mauminum/blob/master/Sketsa%20Aplikasi/Halaman%20Kontak.PNG)
