@@ -10,15 +10,15 @@ Sketsa Aplikasi:
 
 1. Halaman Masuk
 
-
+![](https://github.com/rayyanhartawan/mauminum/blob/master/Sketsa%20Aplikasi/Halaman%20login.PNG)
 
 2. Halaman Daftar
 
-
+![](https://github.com/rayyanhartawan/mauminum/blob/master/Sketsa%20Aplikasi/Halaman%20Daftar.PNG)
 
 3. Halaman Lupa Kata Sandi
 
-
+![](https://github.com/rayyanhartawan/mauminum/blob/master/Sketsa%20Aplikasi/Halaman%20Lupa%20Kata%20Sandi.PNG)
 
 4. Menu Dashboard
 
