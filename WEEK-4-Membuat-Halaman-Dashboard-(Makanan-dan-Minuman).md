@@ -1,0 +1,1 @@
+![](https://github.com/rayyanhartawan/mauminum/blob/master/Sketsa%20Aplikasi/Makana%20dan%20Minuman.PNG)
